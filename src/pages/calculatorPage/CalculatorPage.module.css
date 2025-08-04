@@ -1,0 +1,95 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+}
+
+.title {
+  width: 350px;
+  font-size: 25px;
+  max-width: 700px;
+  margin-bottom: 30px;
+  font-family: "Verdana", sans-serif;
+}
+.rightSide {
+  margin-left: 0;
+  position: relative;
+  left: 0;
+  width: 100%;
+}
+.leftSide {
+  width: 90%;
+  margin-left: 30px;
+  height: 100%;
+    padding: 40px 20px;
+}
+
+/* Tablet ve üzeri */
+@media screen and (min-width: 768px) and (max-width: 1279px) {
+  .container {
+    flex-direction: row;
+    gap: 32px;
+    /* align-items: flex-start; */
+      margin: 0 auto;
+  }
+
+  .leftSide {
+       padding: 60px 32px;
+    /* flex-grow: 1; */
+    margin-left: 20px;
+    /* flex-basis: auto;  */
+    /* max-width: 700px;  */
+  }
+
+  .rightSide {
+    min-width: 260px;
+    flex-shrink: 0;
+    height: 400px;
+    width: 50%;
+    flex-basis: 300px;
+    width: 100%;
+    right: 0;
+    flex-direction: column;
+    position: absolute;
+    bottom: 0;
+  }
+
+  .title {
+    width: 608px;
+    font-size: 30px;
+    max-width: 700px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    font-family: "Verdana", sans-serif;
+  }
+}
+
+/* Desktop ve üzeri */
+@media screen and (min-width: 1280px) {
+  .container {
+    /* gap: 120px; */
+    /* align-items: flex-start; */
+    flex-direction: row;
+    height: 100vh;
+      margin: 0 auto;
+  }
+  .title {
+    width: 608px;
+    font-size: 34px;
+    max-width: 700px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    font-family: "Verdana", sans-serif;
+  }
+  .rightSide{
+    height: 100%;
+    position: relative;
+    margin: 0;
+    
+  }
+  .leftSide{
+     padding: 100px 16px;
+  }
+
+}
